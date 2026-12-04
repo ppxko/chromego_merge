@@ -286,249 +286,238 @@ proxies:
   port: 19999
   server: 185.176.206.9
   type: ss
-- cipher: aes-128-gcm
-  name: Denmark_None_ss_040
-  password: shadowsocks
-  port: 443
-  server: 158.173.24.73
-  type: ss
 - cipher: aes-256-gcm
-  name: Bulgaria_None_ss_041
+  name: Bulgaria_None_ss_040
   password: RexnBgU7EV5ADxG
   port: 7001
   server: 94.156.250.148
   type: ss
 - cipher: aes-128-gcm
-  name: United Kingdom_Manchester_ss_042
+  name: United Kingdom_Manchester_ss_041
   password: shadowsocks
   port: 443
   server: 141.98.101.181
   type: ss
 - cipher: aes-128-gcm
-  name: United Kingdom_Manchester_ss_043
+  name: United Kingdom_Manchester_ss_042
   password: shadowsocks
   port: 443
   server: 141.98.101.178
   type: ss
 - cipher: aes-256-gcm
-  name: France_None_ss_044
-  password: itzvpn@321
-  port: 8388
-  server: 57.131.27.21
-  type: ss
-- cipher: aes-256-gcm
-  name: Italy_None_ss_045
+  name: Italy_None_ss_043
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.72
   type: ss
+  udp: true
 - cipher: aes-256-gcm
-  name: Italy_None_ss_046
+  name: Italy_None_ss_044
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.36
   type: ss
+  udp: true
 - cipher: aes-256-gcm
-  name: Italy_None_ss_047
+  name: Italy_None_ss_045
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.81
   type: ss
+  udp: true
 - cipher: aes-256-gcm
-  name: Italy_None_ss_048
+  name: Italy_None_ss_046
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.63
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: Italy_None_ss_049
+  name: Italy_None_ss_047
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.99
   type: ss
+  udp: true
 - cipher: aes-256-gcm
-  name: Italy_None_ss_050
+  name: Italy_None_ss_048
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.90
   type: ss
+  udp: true
 - cipher: aes-256-gcm
-  name: Italy_None_ss_051
+  name: Italy_None_ss_049
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.45
   type: ss
+  udp: true
 - cipher: aes-256-gcm
-  name: Italy_None_ss_052
+  name: Italy_None_ss_050
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.27
   type: ss
+  udp: true
 - cipher: aes-256-gcm
-  name: Italy_None_ss_053
+  name: Italy_None_ss_051
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.54
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: United States_Ashburn_ss_054
+  name: United States_Ashburn_ss_052
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 185.164.175.81
   type: ss
 - cipher: aes-256-gcm
-  name: Japan_Tokyo_ss_055
+  name: Japan_Tokyo_ss_053
   password: '123456'
   port: 5555
   server: 47.245.40.193
   type: ss
 - cipher: aes-256-gcm
-  name: Japan_Tokyo_ss_056
+  name: Japan_Tokyo_ss_054
   password: 3eOFeNssde7PYYMv
   port: 80
   server: 84.247.155.196
   type: ss
-- cipher: aes-128-gcm
-  name: United States_Washington_ss_057
-  password: shadowsocks
-  port: 443
-  server: 149.22.87.204
-  type: ss
-- cipher: aes-128-gcm
-  name: United States_Washington_ss_058
-  password: shadowsocks
-  port: 443
-  server: 149.22.87.240
-  type: ss
-- cipher: aes-128-gcm
-  name: United States_Washington_ss_059
-  password: shadowsocks
-  port: 443
-  server: 149.22.87.241
-  type: ss
 - cipher: aes-256-gcm
-  name: South Korea_None_ss_060
+  name: South Korea_None_ss_055
   password: qpowi_vip_tunnel_2026_secure
   port: 8388
   server: 211.233.33.228
   type: ss
 - cipher: xchacha20-ietf-poly1305
-  name: Kazakhstan_None_ss_061
+  name: Kazakhstan_None_ss_056
   password: npjPVNklV0ria/kdt6A6g70+y3NsKifcFAFLSvSz2Mg=
   port: 12947
   server: dlc.deltapc.digital
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: Poland_Przemet_ss_062
+  name: Poland_Przemet_ss_057
   password: 29ZZXVa34x7sC48w9FKQ54UKHiJJGTVgKFppBRgviLrVCAYVVyKZdD3obbpjCyk31V5b2G2d7xzqmaPBFdcheCVB9UQ4ZghF
   port: 51628
   server: 156.67.120.205
   type: ss
+- cipher: chacha20-ietf-poly1305
+  name: The Netherlands_Amsterdam_ss_058
+  password: hCgbUnMaoAfSgvE8IKdnGu
+  port: 24759
+  server: 77.221.132.206
+  type: ss
 - cipher: aes-256-gcm
-  name: Iran_None_ss_063
+  name: Iran_None_ss_059
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.241.19.36
   type: ss
 - cipher: aes-256-gcm
-  name: Iran_None_ss_064
+  name: Iran_None_ss_060
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.241.19.29
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: United Kingdom_Enfield_ss_065
+  name: United Kingdom_Enfield_ss_061
   password: oZIoA69Q8yhcQV8ka3Pa3A
   port: 8080
   server: 82.38.31.46
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: United Kingdom_Enfield_ss_066
+  name: United Kingdom_Enfield_ss_062
   password: oZIoA69Q8yhcQV8ka3Pa3A
   port: 443
   server: 82.38.31.162
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: United Kingdom_Enfield_ss_067
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.181
-  type: ss
-- cipher: chacha20-ietf-poly1305
-  name: Russia_None_ss_068
+  name: Russia_None_ss_063
   password: VVlAff77CnAU43Aoc5j15Y
   port: 5112
   server: 90.156.203.62
   type: ss
 - cipher: aes-256-gcm
-  name: Sweden_Stockholm_ss_069
+  name: Sweden_Stockholm_ss_064
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 138.199.55.243
   type: ss
 - cipher: aes-256-gcm
-  name: Singapore_Singapore_ss_070
+  name: Singapore_Singapore_ss_065
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 149.88.106.74
   type: ss
 - cipher: aes-256-gcm
-  name: Singapore_Singapore_ss_071
+  name: Singapore_Singapore_ss_066
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 149.88.107.74
   type: ss
 - cipher: aes-256-gcm
-  name: Singapore_Singapore_ss_072
+  name: Singapore_Singapore_ss_067
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 149.88.107.47
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: United States_None_ss_073
+  name: United States_None_ss_068
   password: ijoUwfdnkz7mX4pWdkSpmEixTZCt2TRm1JDr4BSaBAWkLxYGoXBHXadFKY5D5ZfoVTwqsx46jCmEUDnQUizJDYrM7B5anhnu
   port: 42878
   server: 23.230.52.119
   type: ss
 - cipher: aes-256-gcm
-  name: United States_Los Angeles_ss_074
+  name: United States_Los Angeles_ss_069
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 23.150.152.38
   type: ss
 - cipher: aes-256-gcm
-  name: United States_Santa Clara_ss_075
+  name: United States_Santa Clara_ss_070
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 137.184.89.151
   type: ss
 - cipher: aes-256-gcm
-  name: United States_Chicago_ss_076
+  name: United States_Chicago_ss_071
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 38.128.66.32
   type: ss
 - cipher: aes-256-gcm
-  name: United States_Reston_ss_077
+  name: United States_Reston_ss_072
+  password: kDWvXYZoTBcGkC4
+  port: 8881
+  server: 15.204.246.108
+  type: ss
+- cipher: aes-256-gcm
+  name: United States_Reston_ss_073
+  password: FoOiGlkAA9yPEGP
+  port: 7307
+  server: 15.204.246.132
+  type: ss
+- cipher: aes-256-gcm
+  name: United States_Reston_ss_074
   password: faBAoD54k87UJG7
   port: 2375
   server: 15.204.247.124
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: South Africa_Johannesburg_ss_078
+  name: South Africa_Johannesburg_ss_075
   password: aduB9HGxQHjA2SBMRjkHX6
   port: 443
   server: 102.37.156.224
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: South Africa_Johannesburg_ss_079
+  name: South Africa_Johannesburg_ss_076
   password: Xsy8Ox4yOV3xLlpxtjzs3X
   port: 16233
   server: 102.133.165.160
   type: ss
-- name: United States_San Francisco_trojan_080
+- name: None_None_trojan_077
   network: ws
   password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
   port: 8443
@@ -540,7 +529,7 @@ proxies:
     headers:
       Host: jiangjc.pages.dev
     path: /
-- name: None_None_trojan_081
+- name: None_None_trojan_078
   network: ws
   password: '123456'
   port: 2096
@@ -552,30 +541,77 @@ proxies:
     headers:
       Host: 321dfbc6.uir-9i6.pages.dev
     path: /
-- alpn:
-  - h2
-  grpc-opts:
-    grpc-service-name: trgrpc
-  name: United States_None_trojan_082
-  network: grpc
-  password: gMUkHwfqLVQNr_Wb0GLnz8Vj-YAmHhAB
-  port: 8228
-  server: msl-fl-100.marshonet.store
-  skip-cert-verify: true
-  sni: msl-fl-100.marshonet.store
-  type: trojan
-- name: Malaysia_Kuala Lumpur_trojan_083
+- name: Malaysia_Kuala Lumpur_trojan_079
   password: 5931134d1cde66bf83a54acdfebe7ab2
   port: 443
   server: 47.250.84.25
   type: trojan
 - cipher: aes-256-gcm
-  name: Italy_None_ss_084
+  name: Italy_None_ss_080
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.18
   type: ss
   udp: true
+- alterId: 0
+  cipher: auto
+  name: Iran_None_vmess_081
+  port: 5390
+  server: 94.182.145.114
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 3929a20c-2bd9-4feb-a8c1-ec3e0d486d60
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: Hong Kong_Hong Kong_vmess_082
+  network: ws
+  port: 16645
+  server: b3z1a.xiaoyan.io
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 40c97604-fae8-42cb-9c65-032432047f87
+  ws-opts:
+    headers:
+      Host: 52083e92ea89c1568c444959bf55f937.mobgslb.tbcache.com
+    path: /
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: Hong Kong_Hong Kong_vmess_083
+  network: ws
+  port: 16645
+  server: r5g9m.xiaoyan.io
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 40c97604-fae8-42cb-9c65-032432047f87
+  ws-opts:
+    headers:
+      Host: 52083e92ea89c1568c444959bf55f937.mobgslb.tbcache.com
+    path: /
+- alterId: 0
+  cipher: auto
+  name: Hong Kong_Hong Kong_vmess_084
+  network: ws
+  port: 23026
+  server: 47.244.120.197
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: b9de1bc9-baa7-41ac-86f7-ccd59695cb21
+  ws-opts:
+    headers:
+      Host: 47.244.120.197
+    path: /arki
 - alterId: 0
   cipher: auto
   name: Hong Kong_Hong Kong_vmess_085
@@ -593,33 +629,184 @@ proxies:
     path: /arki
 - alterId: 0
   cipher: auto
-  name: None_None_vmess_086
+  name: United States_Ashburn_vmess_086
   network: ws
   port: 443
-  server: continent-urw-caribbean-respective.trycloudflare.com
-  servername: continent-urw-caribbean-respective.trycloudflare.com
+  server: 47.86.90.31
+  servername: bywxdhirqkjj8xaz.v.3dns.vip
   skip-cert-verify: true
   tls: true
   type: vmess
   udp: true
-  uuid: 2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea
+  uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4
   ws-opts:
     headers:
-      Host: continent-urw-caribbean-respective.trycloudflare.com
-    path: /2a4d24bf-367a-4951-bfe6-50c7a0bdb5ea-vm
-- alterId: 0
+      Host: bywxdhirqkjj8xaz.v.3dns.vip
+    path: /ws-vmess
+- alpn:
+  - ''
+  alterId: 0
   cipher: auto
   name: Hong Kong_Hong Kong_vmess_087
   network: ws
-  port: 36703
-  server: 47.244.120.197
+  port: 16622
+  server: b3z1a.xiaoyan.io
   skip-cert-verify: true
   tls: false
   type: vmess
   udp: true
-  uuid: 45b83519-9c4f-4052-a11b-02e017b636d4
+  uuid: 40c97604-fae8-42cb-9c65-032432047f87
   ws-opts:
-    path: /arki
+    headers:
+      Host: 52083e92ea89c1568c444959bf55f937.mobgslb.tbcache.com
+    path: /
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: Hong Kong_Hong Kong_vmess_088
+  network: ws
+  port: 16632
+  server: b3z1a.xiaoyan.io
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 40c97604-fae8-42cb-9c65-032432047f87
+  ws-opts:
+    headers:
+      Host: 52083e92ea89c1568c444959bf55f937.mobgslb.tbcache.com
+    path: /
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: Hong Kong_Hong Kong_vmess_089
+  network: ws
+  port: 16622
+  server: r5g9m.xiaoyan.io
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 40c97604-fae8-42cb-9c65-032432047f87
+  ws-opts:
+    headers:
+      Host: 52083e92ea89c1568c444959bf55f937.mobgslb.tbcache.com
+    path: /
+- alterId: 0
+  cipher: auto
+  name: Iran_None_vmess_090
+  port: 5389
+  server: dashboard.greenstore.top
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: cd38ed1a-84a1-466b-9c39-0b6366b29b00
+- cipher: chacha20-ietf-poly1305
+  name: Singapore_Singapore_ss_091
+  password: bf5129f1-31f5-4edf-a07a-27ec31b26c1d
+  port: 2096
+  server: 13.229.226.96
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: Singapore_Singapore_ss_092
+  password: bf5129f1-31f5-4edf-a07a-27ec31b26c1d
+  port: 2096
+  server: 13.250.26.48
+  type: ss
+  udp: true
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: Hong Kong_Hong Kong_vmess_093
+  network: ws
+  port: 16616
+  server: r5g9m.xiaoyan.io
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 40c97604-fae8-42cb-9c65-032432047f87
+  ws-opts:
+    headers:
+      Host: 52083e92ea89c1568c444959bf55f937.mobgslb.tbcache.com
+    path: /
+- alterId: 0
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    method: GET
+    path:
+    - /x
+  name: United States_Buffalo_vmess_094
+  network: http
+  port: 23567
+  server: 172.245.106.236
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
+- alterId: 0
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    method: GET
+    path:
+    - /x
+  name: United States_Buffalo_vmess_095
+  network: http
+  port: 52080
+  server: 172.245.106.236
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: United States_None_vmess_096
+  network: ws
+  port: 443
+  server: US032010.westmgreen.com
+  servername: US032010.westmgreen.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 9fbdc725-5523-457c-a6f6-923073237162
+  ws-opts:
+    headers:
+      Host: US032010.westmgreen.com
+    path: /wes
+- alterId: 0
+  cipher: auto
+  name: Iran_None_vmess_097
+  network: tcp
+  port: 5390
+  server: 94.182.145.114
+  tls: false
+  type: vmess
+  uuid: 3929a20c-2bd9-4feb-a8c1-ec3e0d486d60
+- alterId: 0
+  cipher: auto
+  name: Iran_None_vmess_098
+  network: tcp
+  port: 5389
+  server: dashboard.greenstore.top
+  tls: false
+  type: vmess
+  uuid: cd38ed1a-84a1-466b-9c39-0b6366b29b00
 - alterId: 0
   cipher: auto
   name: Unknown_vmess_11
@@ -884,255 +1071,238 @@ proxies:
   port: 19999
   server: 185.176.206.9
   type: ss
-- cipher: aes-128-gcm
-  name: Denmark_None_ss_140
-  password: shadowsocks
-  port: 443
-  server: 158.173.24.73
-  type: ss
 - cipher: aes-256-gcm
-  name: Bulgaria_None_ss_141
+  name: Bulgaria_None_ss_140
   password: RexnBgU7EV5ADxG
   port: 7001
   server: 94.156.250.148
   type: ss
 - cipher: aes-128-gcm
-  name: United Kingdom_Manchester_ss_142
+  name: United Kingdom_Manchester_ss_141
   password: shadowsocks
   port: 443
   server: 141.98.101.181
   type: ss
 - cipher: aes-128-gcm
-  name: United Kingdom_Manchester_ss_143
+  name: United Kingdom_Manchester_ss_142
   password: shadowsocks
   port: 443
   server: 141.98.101.178
   type: ss
 - cipher: aes-256-gcm
-  name: France_None_ss_144
-  password: itzvpn@321
-  port: 8388
-  server: 57.131.27.21
-  type: ss
-- cipher: aes-256-gcm
-  name: Italy_None_ss_145
+  name: Italy_None_ss_143
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.72
   type: ss
+  udp: true
 - cipher: aes-256-gcm
-  name: Italy_None_ss_146
+  name: Italy_None_ss_144
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.36
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: Italy_None_ss_147
+  name: Italy_None_ss_145
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.81
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: Italy_None_ss_148
+  name: Italy_None_ss_146
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.63
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: Italy_None_ss_149
+  name: Italy_None_ss_147
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.99
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: Italy_None_ss_150
+  name: Italy_None_ss_148
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.90
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: Italy_None_ss_151
+  name: Italy_None_ss_149
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.45
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: Italy_None_ss_152
+  name: Italy_None_ss_150
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.27
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: Italy_None_ss_153
+  name: Italy_None_ss_151
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.54
   type: ss
   udp: true
 - cipher: aes-256-gcm
-  name: United States_Ashburn_ss_154
+  name: United States_Ashburn_ss_152
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 185.164.175.81
   type: ss
 - cipher: aes-256-gcm
-  name: Japan_Tokyo_ss_155
+  name: Japan_Tokyo_ss_153
   password: '123456'
   port: 5555
   server: 47.245.40.193
   type: ss
 - cipher: aes-256-gcm
-  name: Japan_Tokyo_ss_156
+  name: Japan_Tokyo_ss_154
   password: 3eOFeNssde7PYYMv
   port: 80
   server: 84.247.155.196
   type: ss
-- cipher: aes-128-gcm
-  name: United States_Washington_ss_157
-  password: shadowsocks
-  port: 443
-  server: 149.22.87.204
-  type: ss
-- cipher: aes-128-gcm
-  name: United States_Washington_ss_158
-  password: shadowsocks
-  port: 443
-  server: 149.22.87.240
-  type: ss
-- cipher: aes-128-gcm
-  name: United States_Washington_ss_159
-  password: shadowsocks
-  port: 443
-  server: 149.22.87.241
-  type: ss
 - cipher: aes-256-gcm
-  name: South Korea_None_ss_160
+  name: South Korea_None_ss_155
   password: qpowi_vip_tunnel_2026_secure
   port: 8388
   server: 211.233.33.228
   type: ss
 - cipher: xchacha20-ietf-poly1305
-  name: Kazakhstan_None_ss_161
+  name: Kazakhstan_None_ss_156
   password: npjPVNklV0ria/kdt6A6g70+y3NsKifcFAFLSvSz2Mg=
   port: 12947
   server: dlc.deltapc.digital
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: Poland_Przemet_ss_162
+  name: Poland_Przemet_ss_157
   password: 29ZZXVa34x7sC48w9FKQ54UKHiJJGTVgKFppBRgviLrVCAYVVyKZdD3obbpjCyk31V5b2G2d7xzqmaPBFdcheCVB9UQ4ZghF
   port: 51628
   server: 156.67.120.205
   type: ss
+- cipher: chacha20-ietf-poly1305
+  name: The Netherlands_Amsterdam_ss_158
+  password: hCgbUnMaoAfSgvE8IKdnGu
+  port: 24759
+  server: 77.221.132.206
+  type: ss
 - cipher: aes-256-gcm
-  name: Iran_None_ss_163
+  name: Iran_None_ss_159
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.241.19.36
   type: ss
 - cipher: aes-256-gcm
-  name: Iran_None_ss_164
+  name: Iran_None_ss_160
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 151.241.19.29
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: United Kingdom_Enfield_ss_165
+  name: United Kingdom_Enfield_ss_161
   password: oZIoA69Q8yhcQV8ka3Pa3A
   port: 8080
   server: 82.38.31.46
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: United Kingdom_Enfield_ss_166
+  name: United Kingdom_Enfield_ss_162
   password: oZIoA69Q8yhcQV8ka3Pa3A
   port: 443
   server: 82.38.31.162
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: United Kingdom_Enfield_ss_167
-  password: k1dBOmOB4oqi7Ump37a1bQ
-  port: 8080
-  server: 82.38.31.181
-  type: ss
-- cipher: chacha20-ietf-poly1305
-  name: Russia_None_ss_168
+  name: Russia_None_ss_163
   password: VVlAff77CnAU43Aoc5j15Y
   port: 5112
   server: 90.156.203.62
   type: ss
 - cipher: aes-256-gcm
-  name: Sweden_Stockholm_ss_169
+  name: Sweden_Stockholm_ss_164
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 138.199.55.243
   type: ss
 - cipher: aes-256-gcm
-  name: Singapore_Singapore_ss_170
+  name: Singapore_Singapore_ss_165
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 149.88.106.74
   type: ss
 - cipher: aes-256-gcm
-  name: Singapore_Singapore_ss_171
+  name: Singapore_Singapore_ss_166
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 149.88.107.74
   type: ss
 - cipher: aes-256-gcm
-  name: Singapore_Singapore_ss_172
+  name: Singapore_Singapore_ss_167
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 149.88.107.47
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: United States_None_ss_173
+  name: United States_None_ss_168
   password: ijoUwfdnkz7mX4pWdkSpmEixTZCt2TRm1JDr4BSaBAWkLxYGoXBHXadFKY5D5ZfoVTwqsx46jCmEUDnQUizJDYrM7B5anhnu
   port: 42878
   server: 23.230.52.119
   type: ss
 - cipher: aes-256-gcm
-  name: United States_Los Angeles_ss_174
+  name: United States_Los Angeles_ss_169
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 23.150.152.38
   type: ss
 - cipher: aes-256-gcm
-  name: United States_Santa Clara_ss_175
+  name: United States_Santa Clara_ss_170
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 137.184.89.151
   type: ss
 - cipher: aes-256-gcm
-  name: United States_Chicago_ss_176
+  name: United States_Chicago_ss_171
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 38.128.66.32
   type: ss
 - cipher: aes-256-gcm
-  name: United States_Reston_ss_177
+  name: United States_Reston_ss_172
+  password: kDWvXYZoTBcGkC4
+  port: 8881
+  server: 15.204.246.108
+  type: ss
+- cipher: aes-256-gcm
+  name: United States_Reston_ss_173
+  password: FoOiGlkAA9yPEGP
+  port: 7307
+  server: 15.204.246.132
+  type: ss
+- cipher: aes-256-gcm
+  name: United States_Reston_ss_174
   password: faBAoD54k87UJG7
   port: 2375
   server: 15.204.247.124
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: South Africa_Johannesburg_ss_178
+  name: South Africa_Johannesburg_ss_175
   password: aduB9HGxQHjA2SBMRjkHX6
   port: 443
   server: 102.37.156.224
   type: ss
 - cipher: chacha20-ietf-poly1305
-  name: South Africa_Johannesburg_ss_179
+  name: South Africa_Johannesburg_ss_176
   password: Xsy8Ox4yOV3xLlpxtjzs3X
   port: 16233
   server: 102.133.165.160
   type: ss
-- name: United States_San Francisco_trojan_180
+- name: United States_San Francisco_trojan_177
   network: ws
   password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
   port: 8443
@@ -1144,7 +1314,7 @@ proxies:
     headers:
       Host: jiangjc.pages.dev
     path: /
-- name: None_None_trojan_181
+- name: None_None_trojan_178
   network: ws
   password: '123456'
   port: 2096
@@ -1156,25 +1326,13 @@ proxies:
     headers:
       Host: 321dfbc6.uir-9i6.pages.dev
     path: /
-- alpn:
-  - h2
-  grpc-opts:
-    grpc-service-name: trgrpc
-  name: United States_None_trojan_182
-  network: grpc
-  password: gMUkHwfqLVQNr_Wb0GLnz8Vj-YAmHhAB
-  port: 8228
-  server: msl-fl-100.marshonet.store
-  skip-cert-verify: true
-  sni: msl-fl-100.marshonet.store
-  type: trojan
-- name: Malaysia_Kuala Lumpur_trojan_183
+- name: Malaysia_Kuala Lumpur_trojan_179
   password: 5931134d1cde66bf83a54acdfebe7ab2
   port: 443
   server: 47.250.84.25
   type: trojan
 - cipher: aes-256-gcm
-  name: Italy_None_ss_184
+  name: Italy_None_ss_180
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   port: 19999
   server: 202.50.253.18
@@ -1182,7 +1340,7 @@ proxies:
   udp: true
 - alterId: 0
   cipher: auto
-  name: Iran_None_vmess_185
+  name: Iran_None_vmess_181
   port: 5390
   server: 94.182.145.114
   skip-cert-verify: true
@@ -1190,9 +1348,43 @@ proxies:
   type: vmess
   udp: true
   uuid: 3929a20c-2bd9-4feb-a8c1-ec3e0d486d60
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: Hong Kong_Hong Kong_vmess_182
+  network: ws
+  port: 16645
+  server: b3z1a.xiaoyan.io
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 40c97604-fae8-42cb-9c65-032432047f87
+  ws-opts:
+    headers:
+      Host: 52083e92ea89c1568c444959bf55f937.mobgslb.tbcache.com
+    path: /
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: Hong Kong_Hong Kong_vmess_183
+  network: ws
+  port: 16645
+  server: r5g9m.xiaoyan.io
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 40c97604-fae8-42cb-9c65-032432047f87
+  ws-opts:
+    headers:
+      Host: 52083e92ea89c1568c444959bf55f937.mobgslb.tbcache.com
+    path: /
 - alterId: 0
   cipher: auto
-  name: Hong Kong_Hong Kong_vmess_186
+  name: Hong Kong_Hong Kong_vmess_184
   network: ws
   port: 23026
   server: 47.244.120.197
@@ -1207,28 +1399,184 @@ proxies:
     path: /arki
 - alterId: 0
   cipher: auto
-  name: Hong Kong_Hong Kong_vmess_187
+  name: Hong Kong_Hong Kong_vmess_185
   network: ws
-  port: 36703
+  port: 44867
   server: 47.244.120.197
   skip-cert-verify: true
   tls: false
   type: vmess
   udp: true
-  uuid: 45b83519-9c4f-4052-a11b-02e017b636d4
+  uuid: 845e6b08-2919-4290-ade0-5dc7dcea59ca
   ws-opts:
+    headers:
+      Host: 47.244.120.197
     path: /arki
-- name: Singapore_Singapore_trojan_188
-  password: Z5lvhmLqSc
-  port: 48994
-  server: 173.234.15.84
-  skip-cert-verify: true
-  sni: m.microsoft.com
-  type: trojan
-  udp: true
 - alterId: 0
   cipher: auto
-  name: Iran_None_vmess_189
+  name: United States_Ashburn_vmess_186
+  network: ws
+  port: 443
+  server: 47.86.90.31
+  servername: bywxdhirqkjj8xaz.v.3dns.vip
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4
+  ws-opts:
+    headers:
+      Host: bywxdhirqkjj8xaz.v.3dns.vip
+    path: /ws-vmess
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: France_None_vmess_187
+  network: ws
+  port: 16622
+  server: b3z1a.xiaoyan.io
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 40c97604-fae8-42cb-9c65-032432047f87
+  ws-opts:
+    headers:
+      Host: 52083e92ea89c1568c444959bf55f937.mobgslb.tbcache.com
+    path: /
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: Hong Kong_Hong Kong_vmess_188
+  network: ws
+  port: 16632
+  server: b3z1a.xiaoyan.io
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 40c97604-fae8-42cb-9c65-032432047f87
+  ws-opts:
+    headers:
+      Host: 52083e92ea89c1568c444959bf55f937.mobgslb.tbcache.com
+    path: /
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: France_None_vmess_189
+  network: ws
+  port: 16622
+  server: r5g9m.xiaoyan.io
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 40c97604-fae8-42cb-9c65-032432047f87
+  ws-opts:
+    headers:
+      Host: 52083e92ea89c1568c444959bf55f937.mobgslb.tbcache.com
+    path: /
+- alterId: 0
+  cipher: auto
+  name: Iran_None_vmess_190
+  port: 5389
+  server: dashboard.greenstore.top
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: cd38ed1a-84a1-466b-9c39-0b6366b29b00
+- cipher: chacha20-ietf-poly1305
+  name: Singapore_Singapore_ss_191
+  password: bf5129f1-31f5-4edf-a07a-27ec31b26c1d
+  port: 2096
+  server: 13.229.226.96
+  type: ss
+  udp: true
+- cipher: chacha20-ietf-poly1305
+  name: Singapore_Singapore_ss_192
+  password: bf5129f1-31f5-4edf-a07a-27ec31b26c1d
+  port: 2096
+  server: 13.250.26.48
+  type: ss
+  udp: true
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: Hong Kong_Hong Kong_vmess_193
+  network: ws
+  port: 16616
+  server: r5g9m.xiaoyan.io
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 40c97604-fae8-42cb-9c65-032432047f87
+  ws-opts:
+    headers:
+      Host: 52083e92ea89c1568c444959bf55f937.mobgslb.tbcache.com
+    path: /
+- alterId: 0
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    method: GET
+    path:
+    - /x
+  name: United States_Buffalo_vmess_194
+  network: http
+  port: 23567
+  server: 172.245.106.236
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 94b804fa-f7f0-4105-9544-ec667c876bee
+- alterId: 0
+  cipher: auto
+  http-opts:
+    headers:
+      Host:
+      - down-cdn.dingtalk.com
+    method: GET
+    path:
+    - /x
+  name: United States_Buffalo_vmess_195
+  network: http
+  port: 52080
+  server: 172.245.106.236
+  skip-cert-verify: true
+  tls: false
+  type: vmess
+  udp: true
+  uuid: 069b590d-895b-4707-bf71-7c204c3f6e77
+- alpn:
+  - ''
+  alterId: 0
+  cipher: auto
+  name: United States_None_vmess_196
+  network: ws
+  port: 443
+  server: US032010.westmgreen.com
+  servername: US032010.westmgreen.com
+  skip-cert-verify: true
+  tls: true
+  type: vmess
+  udp: true
+  uuid: 9fbdc725-5523-457c-a6f6-923073237162
+  ws-opts:
+    headers:
+      Host: US032010.westmgreen.com
+    path: /wes
+- alterId: 0
+  cipher: auto
+  name: Iran_None_vmess_197
   network: tcp
   port: 5390
   server: 94.182.145.114
@@ -1237,13 +1585,13 @@ proxies:
   uuid: 3929a20c-2bd9-4feb-a8c1-ec3e0d486d60
 - alterId: 0
   cipher: auto
-  name: Singapore_None_vmess_190
-  network: none
-  port: 47116
-  server: 43.173.67.42
+  name: Iran_None_vmess_198
+  network: tcp
+  port: 5389
+  server: dashboard.greenstore.top
   tls: false
   type: vmess
-  uuid: fc3347e2-007d-4cad-fe28-3d80672c3ccc
+  uuid: cd38ed1a-84a1-466b-9c39-0b6366b29b00
 proxy-groups:
 - name: 节点选择
   type: select
@@ -1289,11 +1637,11 @@ proxy-groups:
   - United Kingdom_London_ss_037
   - United Kingdom_London_ss_038
   - United Kingdom_None_ss_039
-  - Denmark_None_ss_040
-  - Bulgaria_None_ss_041
+  - Bulgaria_None_ss_040
+  - United Kingdom_Manchester_ss_041
   - United Kingdom_Manchester_ss_042
-  - United Kingdom_Manchester_ss_043
-  - France_None_ss_044
+  - Italy_None_ss_043
+  - Italy_None_ss_044
   - Italy_None_ss_045
   - Italy_None_ss_046
   - Italy_None_ss_047
@@ -1301,42 +1649,53 @@ proxy-groups:
   - Italy_None_ss_049
   - Italy_None_ss_050
   - Italy_None_ss_051
-  - Italy_None_ss_052
-  - Italy_None_ss_053
-  - United States_Ashburn_ss_054
-  - Japan_Tokyo_ss_055
-  - Japan_Tokyo_ss_056
-  - United States_Washington_ss_057
-  - United States_Washington_ss_058
-  - United States_Washington_ss_059
-  - South Korea_None_ss_060
-  - Kazakhstan_None_ss_061
-  - Poland_Przemet_ss_062
-  - Iran_None_ss_063
-  - Iran_None_ss_064
-  - United Kingdom_Enfield_ss_065
-  - United Kingdom_Enfield_ss_066
-  - United Kingdom_Enfield_ss_067
-  - Russia_None_ss_068
-  - Sweden_Stockholm_ss_069
-  - Singapore_Singapore_ss_070
-  - Singapore_Singapore_ss_071
-  - Singapore_Singapore_ss_072
-  - United States_None_ss_073
-  - United States_Los Angeles_ss_074
-  - United States_Santa Clara_ss_075
-  - United States_Chicago_ss_076
-  - United States_Reston_ss_077
-  - South Africa_Johannesburg_ss_078
-  - South Africa_Johannesburg_ss_079
-  - United States_San Francisco_trojan_080
-  - None_None_trojan_081
-  - United States_None_trojan_082
-  - Malaysia_Kuala Lumpur_trojan_083
-  - Italy_None_ss_084
+  - United States_Ashburn_ss_052
+  - Japan_Tokyo_ss_053
+  - Japan_Tokyo_ss_054
+  - South Korea_None_ss_055
+  - Kazakhstan_None_ss_056
+  - Poland_Przemet_ss_057
+  - The Netherlands_Amsterdam_ss_058
+  - Iran_None_ss_059
+  - Iran_None_ss_060
+  - United Kingdom_Enfield_ss_061
+  - United Kingdom_Enfield_ss_062
+  - Russia_None_ss_063
+  - Sweden_Stockholm_ss_064
+  - Singapore_Singapore_ss_065
+  - Singapore_Singapore_ss_066
+  - Singapore_Singapore_ss_067
+  - United States_None_ss_068
+  - United States_Los Angeles_ss_069
+  - United States_Santa Clara_ss_070
+  - United States_Chicago_ss_071
+  - United States_Reston_ss_072
+  - United States_Reston_ss_073
+  - United States_Reston_ss_074
+  - South Africa_Johannesburg_ss_075
+  - South Africa_Johannesburg_ss_076
+  - None_None_trojan_077
+  - None_None_trojan_078
+  - Malaysia_Kuala Lumpur_trojan_079
+  - Italy_None_ss_080
+  - Iran_None_vmess_081
+  - Hong Kong_Hong Kong_vmess_082
+  - Hong Kong_Hong Kong_vmess_083
+  - Hong Kong_Hong Kong_vmess_084
   - Hong Kong_Hong Kong_vmess_085
-  - None_None_vmess_086
+  - United States_Ashburn_vmess_086
   - Hong Kong_Hong Kong_vmess_087
+  - Hong Kong_Hong Kong_vmess_088
+  - Hong Kong_Hong Kong_vmess_089
+  - Iran_None_vmess_090
+  - Singapore_Singapore_ss_091
+  - Singapore_Singapore_ss_092
+  - Hong Kong_Hong Kong_vmess_093
+  - United States_Buffalo_vmess_094
+  - United States_Buffalo_vmess_095
+  - United States_None_vmess_096
+  - Iran_None_vmess_097
+  - Iran_None_vmess_098
   - Unknown_vmess_11
   - Unknown_vmess_12
   - Unknown_vmess_13
@@ -1376,11 +1735,11 @@ proxy-groups:
   - United Kingdom_London_ss_137
   - United Kingdom_London_ss_138
   - United Kingdom_None_ss_139
-  - Denmark_None_ss_140
-  - Bulgaria_None_ss_141
+  - Bulgaria_None_ss_140
+  - United Kingdom_Manchester_ss_141
   - United Kingdom_Manchester_ss_142
-  - United Kingdom_Manchester_ss_143
-  - France_None_ss_144
+  - Italy_None_ss_143
+  - Italy_None_ss_144
   - Italy_None_ss_145
   - Italy_None_ss_146
   - Italy_None_ss_147
@@ -1388,45 +1747,53 @@ proxy-groups:
   - Italy_None_ss_149
   - Italy_None_ss_150
   - Italy_None_ss_151
-  - Italy_None_ss_152
-  - Italy_None_ss_153
-  - United States_Ashburn_ss_154
-  - Japan_Tokyo_ss_155
-  - Japan_Tokyo_ss_156
-  - United States_Washington_ss_157
-  - United States_Washington_ss_158
-  - United States_Washington_ss_159
-  - South Korea_None_ss_160
-  - Kazakhstan_None_ss_161
-  - Poland_Przemet_ss_162
-  - Iran_None_ss_163
-  - Iran_None_ss_164
-  - United Kingdom_Enfield_ss_165
-  - United Kingdom_Enfield_ss_166
-  - United Kingdom_Enfield_ss_167
-  - Russia_None_ss_168
-  - Sweden_Stockholm_ss_169
-  - Singapore_Singapore_ss_170
-  - Singapore_Singapore_ss_171
-  - Singapore_Singapore_ss_172
-  - United States_None_ss_173
-  - United States_Los Angeles_ss_174
-  - United States_Santa Clara_ss_175
-  - United States_Chicago_ss_176
-  - United States_Reston_ss_177
-  - South Africa_Johannesburg_ss_178
-  - South Africa_Johannesburg_ss_179
-  - United States_San Francisco_trojan_180
-  - None_None_trojan_181
-  - United States_None_trojan_182
-  - Malaysia_Kuala Lumpur_trojan_183
-  - Italy_None_ss_184
-  - Iran_None_vmess_185
-  - Hong Kong_Hong Kong_vmess_186
-  - Hong Kong_Hong Kong_vmess_187
-  - Singapore_Singapore_trojan_188
-  - Iran_None_vmess_189
-  - Singapore_None_vmess_190
+  - United States_Ashburn_ss_152
+  - Japan_Tokyo_ss_153
+  - Japan_Tokyo_ss_154
+  - South Korea_None_ss_155
+  - Kazakhstan_None_ss_156
+  - Poland_Przemet_ss_157
+  - The Netherlands_Amsterdam_ss_158
+  - Iran_None_ss_159
+  - Iran_None_ss_160
+  - United Kingdom_Enfield_ss_161
+  - United Kingdom_Enfield_ss_162
+  - Russia_None_ss_163
+  - Sweden_Stockholm_ss_164
+  - Singapore_Singapore_ss_165
+  - Singapore_Singapore_ss_166
+  - Singapore_Singapore_ss_167
+  - United States_None_ss_168
+  - United States_Los Angeles_ss_169
+  - United States_Santa Clara_ss_170
+  - United States_Chicago_ss_171
+  - United States_Reston_ss_172
+  - United States_Reston_ss_173
+  - United States_Reston_ss_174
+  - South Africa_Johannesburg_ss_175
+  - South Africa_Johannesburg_ss_176
+  - United States_San Francisco_trojan_177
+  - None_None_trojan_178
+  - Malaysia_Kuala Lumpur_trojan_179
+  - Italy_None_ss_180
+  - Iran_None_vmess_181
+  - Hong Kong_Hong Kong_vmess_182
+  - Hong Kong_Hong Kong_vmess_183
+  - Hong Kong_Hong Kong_vmess_184
+  - Hong Kong_Hong Kong_vmess_185
+  - United States_Ashburn_vmess_186
+  - France_None_vmess_187
+  - Hong Kong_Hong Kong_vmess_188
+  - France_None_vmess_189
+  - Iran_None_vmess_190
+  - Singapore_Singapore_ss_191
+  - Singapore_Singapore_ss_192
+  - Hong Kong_Hong Kong_vmess_193
+  - United States_Buffalo_vmess_194
+  - United States_Buffalo_vmess_195
+  - United States_None_vmess_196
+  - Iran_None_vmess_197
+  - Iran_None_vmess_198
 - name: 自动选择
   type: url-test
   url: http://www.gstatic.com/generate_204
@@ -1472,11 +1839,11 @@ proxy-groups:
   - United Kingdom_London_ss_037
   - United Kingdom_London_ss_038
   - United Kingdom_None_ss_039
-  - Denmark_None_ss_040
-  - Bulgaria_None_ss_041
+  - Bulgaria_None_ss_040
+  - United Kingdom_Manchester_ss_041
   - United Kingdom_Manchester_ss_042
-  - United Kingdom_Manchester_ss_043
-  - France_None_ss_044
+  - Italy_None_ss_043
+  - Italy_None_ss_044
   - Italy_None_ss_045
   - Italy_None_ss_046
   - Italy_None_ss_047
@@ -1484,42 +1851,53 @@ proxy-groups:
   - Italy_None_ss_049
   - Italy_None_ss_050
   - Italy_None_ss_051
-  - Italy_None_ss_052
-  - Italy_None_ss_053
-  - United States_Ashburn_ss_054
-  - Japan_Tokyo_ss_055
-  - Japan_Tokyo_ss_056
-  - United States_Washington_ss_057
-  - United States_Washington_ss_058
-  - United States_Washington_ss_059
-  - South Korea_None_ss_060
-  - Kazakhstan_None_ss_061
-  - Poland_Przemet_ss_062
-  - Iran_None_ss_063
-  - Iran_None_ss_064
-  - United Kingdom_Enfield_ss_065
-  - United Kingdom_Enfield_ss_066
-  - United Kingdom_Enfield_ss_067
-  - Russia_None_ss_068
-  - Sweden_Stockholm_ss_069
-  - Singapore_Singapore_ss_070
-  - Singapore_Singapore_ss_071
-  - Singapore_Singapore_ss_072
-  - United States_None_ss_073
-  - United States_Los Angeles_ss_074
-  - United States_Santa Clara_ss_075
-  - United States_Chicago_ss_076
-  - United States_Reston_ss_077
-  - South Africa_Johannesburg_ss_078
-  - South Africa_Johannesburg_ss_079
-  - United States_San Francisco_trojan_080
-  - None_None_trojan_081
-  - United States_None_trojan_082
-  - Malaysia_Kuala Lumpur_trojan_083
-  - Italy_None_ss_084
+  - United States_Ashburn_ss_052
+  - Japan_Tokyo_ss_053
+  - Japan_Tokyo_ss_054
+  - South Korea_None_ss_055
+  - Kazakhstan_None_ss_056
+  - Poland_Przemet_ss_057
+  - The Netherlands_Amsterdam_ss_058
+  - Iran_None_ss_059
+  - Iran_None_ss_060
+  - United Kingdom_Enfield_ss_061
+  - United Kingdom_Enfield_ss_062
+  - Russia_None_ss_063
+  - Sweden_Stockholm_ss_064
+  - Singapore_Singapore_ss_065
+  - Singapore_Singapore_ss_066
+  - Singapore_Singapore_ss_067
+  - United States_None_ss_068
+  - United States_Los Angeles_ss_069
+  - United States_Santa Clara_ss_070
+  - United States_Chicago_ss_071
+  - United States_Reston_ss_072
+  - United States_Reston_ss_073
+  - United States_Reston_ss_074
+  - South Africa_Johannesburg_ss_075
+  - South Africa_Johannesburg_ss_076
+  - None_None_trojan_077
+  - None_None_trojan_078
+  - Malaysia_Kuala Lumpur_trojan_079
+  - Italy_None_ss_080
+  - Iran_None_vmess_081
+  - Hong Kong_Hong Kong_vmess_082
+  - Hong Kong_Hong Kong_vmess_083
+  - Hong Kong_Hong Kong_vmess_084
   - Hong Kong_Hong Kong_vmess_085
-  - None_None_vmess_086
+  - United States_Ashburn_vmess_086
   - Hong Kong_Hong Kong_vmess_087
+  - Hong Kong_Hong Kong_vmess_088
+  - Hong Kong_Hong Kong_vmess_089
+  - Iran_None_vmess_090
+  - Singapore_Singapore_ss_091
+  - Singapore_Singapore_ss_092
+  - Hong Kong_Hong Kong_vmess_093
+  - United States_Buffalo_vmess_094
+  - United States_Buffalo_vmess_095
+  - United States_None_vmess_096
+  - Iran_None_vmess_097
+  - Iran_None_vmess_098
   - Unknown_vmess_11
   - Unknown_vmess_12
   - Unknown_vmess_13
@@ -1559,11 +1937,11 @@ proxy-groups:
   - United Kingdom_London_ss_137
   - United Kingdom_London_ss_138
   - United Kingdom_None_ss_139
-  - Denmark_None_ss_140
-  - Bulgaria_None_ss_141
+  - Bulgaria_None_ss_140
+  - United Kingdom_Manchester_ss_141
   - United Kingdom_Manchester_ss_142
-  - United Kingdom_Manchester_ss_143
-  - France_None_ss_144
+  - Italy_None_ss_143
+  - Italy_None_ss_144
   - Italy_None_ss_145
   - Italy_None_ss_146
   - Italy_None_ss_147
@@ -1571,45 +1949,53 @@ proxy-groups:
   - Italy_None_ss_149
   - Italy_None_ss_150
   - Italy_None_ss_151
-  - Italy_None_ss_152
-  - Italy_None_ss_153
-  - United States_Ashburn_ss_154
-  - Japan_Tokyo_ss_155
-  - Japan_Tokyo_ss_156
-  - United States_Washington_ss_157
-  - United States_Washington_ss_158
-  - United States_Washington_ss_159
-  - South Korea_None_ss_160
-  - Kazakhstan_None_ss_161
-  - Poland_Przemet_ss_162
-  - Iran_None_ss_163
-  - Iran_None_ss_164
-  - United Kingdom_Enfield_ss_165
-  - United Kingdom_Enfield_ss_166
-  - United Kingdom_Enfield_ss_167
-  - Russia_None_ss_168
-  - Sweden_Stockholm_ss_169
-  - Singapore_Singapore_ss_170
-  - Singapore_Singapore_ss_171
-  - Singapore_Singapore_ss_172
-  - United States_None_ss_173
-  - United States_Los Angeles_ss_174
-  - United States_Santa Clara_ss_175
-  - United States_Chicago_ss_176
-  - United States_Reston_ss_177
-  - South Africa_Johannesburg_ss_178
-  - South Africa_Johannesburg_ss_179
-  - United States_San Francisco_trojan_180
-  - None_None_trojan_181
-  - United States_None_trojan_182
-  - Malaysia_Kuala Lumpur_trojan_183
-  - Italy_None_ss_184
-  - Iran_None_vmess_185
-  - Hong Kong_Hong Kong_vmess_186
-  - Hong Kong_Hong Kong_vmess_187
-  - Singapore_Singapore_trojan_188
-  - Iran_None_vmess_189
-  - Singapore_None_vmess_190
+  - United States_Ashburn_ss_152
+  - Japan_Tokyo_ss_153
+  - Japan_Tokyo_ss_154
+  - South Korea_None_ss_155
+  - Kazakhstan_None_ss_156
+  - Poland_Przemet_ss_157
+  - The Netherlands_Amsterdam_ss_158
+  - Iran_None_ss_159
+  - Iran_None_ss_160
+  - United Kingdom_Enfield_ss_161
+  - United Kingdom_Enfield_ss_162
+  - Russia_None_ss_163
+  - Sweden_Stockholm_ss_164
+  - Singapore_Singapore_ss_165
+  - Singapore_Singapore_ss_166
+  - Singapore_Singapore_ss_167
+  - United States_None_ss_168
+  - United States_Los Angeles_ss_169
+  - United States_Santa Clara_ss_170
+  - United States_Chicago_ss_171
+  - United States_Reston_ss_172
+  - United States_Reston_ss_173
+  - United States_Reston_ss_174
+  - South Africa_Johannesburg_ss_175
+  - South Africa_Johannesburg_ss_176
+  - United States_San Francisco_trojan_177
+  - None_None_trojan_178
+  - Malaysia_Kuala Lumpur_trojan_179
+  - Italy_None_ss_180
+  - Iran_None_vmess_181
+  - Hong Kong_Hong Kong_vmess_182
+  - Hong Kong_Hong Kong_vmess_183
+  - Hong Kong_Hong Kong_vmess_184
+  - Hong Kong_Hong Kong_vmess_185
+  - United States_Ashburn_vmess_186
+  - France_None_vmess_187
+  - Hong Kong_Hong Kong_vmess_188
+  - France_None_vmess_189
+  - Iran_None_vmess_190
+  - Singapore_Singapore_ss_191
+  - Singapore_Singapore_ss_192
+  - Hong Kong_Hong Kong_vmess_193
+  - United States_Buffalo_vmess_194
+  - United States_Buffalo_vmess_195
+  - United States_None_vmess_196
+  - Iran_None_vmess_197
+  - Iran_None_vmess_198
 rules:
 - DOMAIN-SUFFIX,xn--ngstr-lra8j.com,节点选择
 - DOMAIN-SUFFIX,services.googleapis.cn,节点选择
